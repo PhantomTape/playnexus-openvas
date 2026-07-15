@@ -39,7 +39,7 @@
     "three": "^0.160.0",
     "@react-three/fiber": "^8.15.11",
     "@react-three/drei": "^9.92.7",
-    "framer-motion": "^10.16.16"
+    "framer-motion": "^12.42.2"
   },
   "build": {
     "appId": "com.playnexus.openvas",
